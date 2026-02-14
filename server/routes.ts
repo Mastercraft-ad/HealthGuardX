@@ -5,7 +5,7 @@ import CryptoJS from "crypto-js";
 import { randomBytes } from "crypto";
 
 // Admin wallet address
-const ADMIN_WALLET_ADDRESS = "0x3c17f3F514658fACa2D24DE1d29F542a836FD10A".toLowerCase();
+const ADMIN_WALLET_ADDRESS = "0x3c17f3F514658fACa2D24DE1d29F542a836FD10A".toLowerCase() || "0x82e160da7180AF3e2BB89D7095296d61e139a5a4".toLowerCase();
 
 // Helper function to generate UID (at least 9 digits after HID) with collision handling
 async function generateUID(): Promise<string> {
